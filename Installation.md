@@ -8,15 +8,6 @@ Latest version: [WindowsGSM.exe](https://github.com/BattlefieldDuck/WindowsGSM/r
 📁 New Folder
 |-WindowsGSM.exe
 ```
-> Some folders will be created in the folder
-```
-📁 New Folder
-|-📁 backups
-|-📁 installer
-|-📁 logs
-|-📁 servers
-|-WindowsGSM.exe
-```
 
 ### 3. Run WindowsGSM.exe
 WindowsGSM is ready to work!
