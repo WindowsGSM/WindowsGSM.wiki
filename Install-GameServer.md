@@ -1,6 +1,6 @@
 WindowsGSM supports installing GameServer by just one-click.
 
-**Here is the list of the GameServers which is supported**
+**Here is the list of the GameServers which are supported**
 * Team Fortress 2 Dedicated Server
 * (More GameServers will be supported...)
 
