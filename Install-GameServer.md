@@ -1,8 +1,14 @@
 WindowsGSM supports installing GameServer by just one-click.
 
 **Here is the list of the GameServers which are supported**
-* Team Fortress 2 Dedicated Server
-* (More GameServers will be supported...)
+
+|               |   Game Server   |
+| ------------- | --------------- |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/csgo.png?raw=true) | Counter-Strike: Global Offensive Dedicated Server |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/gmod.png?raw=true) | Garry's Mod Dedicated Server                      |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/rust.png?raw=true) | Rust Dedicated Server                             |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/tf2.png?raw=true)  | Team Fortress 2 Dedicated Server                  |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/mcpe.png?raw=true) | Minecraft Pocket Edition Server (PocketMine-MP)   |
 
 ### 1. Hover on **Servers** and click **Install GameServer**
 ![WindowsGSM_Install_1](https://windowsgsm.battlefieldduck.com/screenshot/WindowsGSM_Install_1.png)
