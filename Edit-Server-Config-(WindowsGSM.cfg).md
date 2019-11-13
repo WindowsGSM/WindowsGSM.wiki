@@ -1,5 +1,5 @@
 ### 1. Hover on Servers and click Server Config
-![WindowsGSM_Install_1](https://windowsgsm.battlefieldduck.com/screenshot/WindowsGSM_EditServerConfig_1.png)
+![WindowsGSM_Install_1](https://tatlead.com/WindowsGSM/screenshot/WindowsGSM_EditServerConfig_1.png)
 
 ### 2. Edit WindowsGSM.cfg and save
 The default WindowsGSM.cfg look like this
