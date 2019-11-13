@@ -11,13 +11,13 @@ WindowsGSM supports installing GameServer by just one-click.
 | ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/mcpe.png?raw=true) | Minecraft Pocket Edition Server (PocketMine-MP)   |
 
 ### 1. Hover on **Servers** and click **Install GameServer**
-![WindowsGSM_Install_1](https://windowsgsm.battlefieldduck.com/screenshot/WindowsGSM_Install_1.png)
+![WindowsGSM_Install_1](https://tatlead.com/WindowsGSM/screenshot/WindowsGSM_Install_1.png)
 
 ### 2. Fill in the Server Name and choose a Game Server type
-![WindowsGSM_Install_1](https://windowsgsm.battlefieldduck.com/screenshot/WindowsGSM_Install_3.png)
+![WindowsGSM_Install_1](https://tatlead.com/WindowsGSM/screenshot/WindowsGSM_Install_3.png)
 
 ### 3. Click Install button
 
 
 ### 4. After Installed, a server will be in WindowsGSM serverlist
-![WindowsGSM_Install_1](https://windowsgsm.battlefieldduck.com/screenshot/WindowsGSM_Install_5.png)
+![WindowsGSM_Install_1](https://tatlead.com/WindowsGSM/screenshot/WindowsGSM_Install_5.png)
