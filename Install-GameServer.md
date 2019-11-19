@@ -4,6 +4,8 @@ WindowsGSM supports installing GameServer by just one-click.
 
 |               |   Game Server   |
 | ------------- | --------------- |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/cs.png?raw=true)   | Counter-Strike: 1.6 Dedicated Server              |
+| ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/cscz.png?raw=true) | Counter-Strike: Condition Zero Dedicated Server   |
 | ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/csgo.png?raw=true) | Counter-Strike: Global Offensive Dedicated Server |
 | ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/gmod.png?raw=true) | Garry's Mod Dedicated Server                      |
 | ![logo](https://github.com/BattlefieldDuck/WindowsGSM/blob/master/WindowsGSM/Images/games/rust.png?raw=true) | Rust Dedicated Server                             |
